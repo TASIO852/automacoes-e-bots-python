@@ -1,0 +1,7 @@
+hikari
+hikari-lightbulb
+requests
+numpy
+pandas
+google-api-python-client
+oauth2client
